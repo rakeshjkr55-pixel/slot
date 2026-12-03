@@ -1,6 +1,5 @@
-<img width="1917" height="1020" alt="Screenshot 2026-12-03 201306" src="https://github.com/user-attachments/assets/b4210728-54a5-4f9d-8e68-2fab8f650d45" /># Ex03 Time Table
-## Date:
-
+## Date:03/12/2026
+Reg No: 26011138
 ## AIM
 To write a html webpage page to display your slot timetable.
 
