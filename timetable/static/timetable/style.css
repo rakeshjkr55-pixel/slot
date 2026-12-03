@@ -1,0 +1,51 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #fce7f3, #ede9fe);
+    text-align: center;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+h1 {
+    background: linear-gradient(90deg, #7c3aed, #ec4899);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #999;
+}
+
+table {
+    width: 85%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #aaa;
+}
+
+th {
+    background: #7c3aed;
+    color: white;
+    padding: 18px;
+}
+
+td {
+    padding: 16px;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+tr:nth-child(even) {
+    background: #f3e8ff;
+}
+
+tr:nth-child(odd) {
+    background: #fdf2f8;
+}
+
+tr:hover {
+    background: #bfdbfe;
+    transition: 0.3s;
+}
